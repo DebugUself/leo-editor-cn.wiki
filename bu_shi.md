@@ -18,4 +18,4 @@
 
 如何通过翻译/校对文档, 获得更多认识实践? 
 
-这边请: [幼狮模式](https://github.com/DebugUself/leo-editor-cn/wiki/you_shi)
+这边请: [幼狮模式](https://github.com/DebugUself/leo-editor-cn/wiki/you_shi) / [校对模式](https://github.com/DebugUself/leo-editor-cn/wiki/how2proof)

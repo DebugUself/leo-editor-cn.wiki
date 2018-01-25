@@ -16,7 +16,7 @@
 - 如果没有, 新建一个 issue (title 为文档标题. 如 ``A Brief Summary of Leo``)
 
 ## 翻译
-- 打开主文件: leo-editor-zh/LeoDocs.leo
+- 打开主文件: leo-editor-cn/LeoDocs.leo
 - 选择对应文章翻译
 - 输入 rst3 命令
 

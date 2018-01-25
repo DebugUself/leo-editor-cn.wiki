@@ -2,4 +2,3 @@
 - [布狮模式](bu_shi)
 - [幼狮模式](you_shi)
 - [宗狮模式](zong_shi)
-- [如何翻译](how2translate)

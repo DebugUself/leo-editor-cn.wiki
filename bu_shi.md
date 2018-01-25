@@ -4,7 +4,7 @@
 
 所知甚少, 但闯无妨. 
 
-- [主页](http://leoeditor.com/)
+- [Leo 主页](http://leoeditor.com/)
 
 一图胜前言, 下面两本秘籍, 让你功力大增
 - [Leo 截屏](http://leoeditor.com/screen-shots.html)

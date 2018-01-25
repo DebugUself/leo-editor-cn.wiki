@@ -8,12 +8,12 @@
 - 这边请: [布狮模式](https://github.com/DebugUself/leo-editor-cn/wiki/bu_shi)
 
 ## 幼狮
-- 用过几次 Leo, 你体验一般.
+- 用过几次 Leo, 但未体验 rst3 命令.
 - 从此淡出视线, 编程非 Leo 即用.
-- 这边请: 幼狮模式
+- 这边请: [幼狮模式](https://github.com/DebugUself/leo-editor-cn/wiki/you_shi)
 
 ## 宗狮
 - 编辑器众多, 你独爱 Leo.
 - 教程无数, 人 Leo 合一.
-- 这边请: 宗狮模式
+- 这边请: [宗狮模式](https://github.com/DebugUself/leo-editor-cn/wiki/zong_shi)
 

@@ -5,7 +5,7 @@
 ## 布狮
 - 未曾听过 Leo, 你有缘至此.
 - 恭喜你, 小布狮, 来到一个新奇世界!
-- 这边请: [布狮模式](bu_shi.md)
+- 这边请: [布狮模式](https://github.com/DebugUself/leo-editor-cn/wiki/bu_shi)
 
 ## 幼狮
 - 用过几次 Leo, 你体验一般.

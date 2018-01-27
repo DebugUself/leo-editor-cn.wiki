@@ -1,10 +1,10 @@
 # 申请校对
 
-在 PR 列表下可看到 [目前处于校对状态的文章](https://github.com/xitu/gold-miner/pulls?q=is%3Apr+is%3Aopen+label%3A%E6%A0%A1%E5%AF%B9%E8%AE%A4%E9%A2%86)。你可以随意挑选自己感兴趣的文章。之后在对应的文章 PR 下 @OMlalala 并发送 `认领校对` 来申请参与校对。每篇文章原则上需要两个校对人员参与，以 PR 下时间先后顺序为准。
+在 PR 列表下可看到 [目前处于校对状态的文章](https://github.com/DebugUself/leo-editor-cn/pulls?q=is%3Apr+is%3Aopen+label%3A%E6%A0%A1%E5%AF%B9%E8%AE%A4%E9%A2%86)。你可以随意挑选自己感兴趣的文章。之后在对应的文章 PR 下 @OMlalala 并发送 `认领校对` 来申请参与校对。每篇文章原则上需要两个校对人员参与，以 PR 下时间先后顺序为准。
 
 # 开始校对
 
-每个 PR 的校对地址为对应的 `Files changed`页面，例如：某 PR 的地址为：`/DebugUself/leo-editor-cn/pull/1351` 则对应的校对地址为 `/DebugUself/leo-editor-cn/pull/1351/files`。当然，你不用手动修改地址。在 PR 的导航栏里有 `Files changed` 选项卡。如下图：
+每个 PR 的校对地址为对应的 `Files changed`页面，例如：某 PR 的地址为：`/DebugUself/leo-editor-cn/pull/6` 则对应的校对地址为 `/DebugUself/leo-editor-cn/pull/6/files`。当然，你不用手动修改地址。在 PR 的导航栏里有 `Files changed` 选项卡。如下图：
 
 ![](https://ww1.sinaimg.cn/large/006tKfTcgy1fdl7f441o0j30rw01smxb.jpg)
 
@@ -14,7 +14,7 @@
 
 在你认为某行的翻译不恰当时，可以将鼠标放置在译文的当前行上，左侧会出现一个加号，点击加号进行评论即可。如下图：
 
-![](https://ww3.sinaimg.cn/large/006tKfTcgy1fdl7jb5optj30m307a75h.jpg)
+![](http://omjtq6wcu.bkt.clouddn.com/proof-comment.png)
 
 请注意，为了提升沟通效率，你可能需要遵守以下校对规范：
 

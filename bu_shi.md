@@ -4,7 +4,8 @@
 
 所知甚少, 但闯无妨. 
 
-- [Leo 主页](http://leoeditor.com/)
+- 英文好的: [Leo 主页](http://leoeditor.com/)
+- 中文好的: [狮从大妈](https://github.com/DebugUself/leo-editor-cn/wiki/zoomquiet-leo)
 
 一图胜前言, 下面两本秘籍, 让你功力大增
 - [Leo 截屏](http://leoeditor.com/screen-shots.html)

@@ -4,6 +4,8 @@
 
 感谢你们!
 
+目录结构参照 [官方文档](http://leoeditor.com/leo_toc.html) 
+
 h1|h2|words|Leonine
 ---|---|---|---
 |Leo's home page||253|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/5)

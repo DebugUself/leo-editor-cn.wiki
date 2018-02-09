@@ -9,7 +9,7 @@
 h1|h2|words|Leonine
 ---|---|---|---
 |Leo's home page||253|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/5)
-|Preliminaries|A Brief Summary of Leo|289|
+|Preliminaries|A Brief Summary of Leo|289|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/16)
 ||What People are Saying about Leo|2885|
 ||Acknowledgements|816|
 ||Leo’s MIT license|222|

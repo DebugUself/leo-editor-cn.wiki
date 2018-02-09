@@ -14,8 +14,8 @@ h1|h2|words|Leonine
 ||Acknowledgements|816|
 ||Leo’s MIT license|222|
 |Downloading, Installing & Running Leo|Downloading Leo|181|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/7)
-||Installing Leo|1714|
-||Running Leo|863|
+||Installing Leo|1714|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/14)
+||Running Leo|863|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/15)
 |Cheat Sheet||2034|
 |Videos about Leo||141|
 |Tutorials||70|

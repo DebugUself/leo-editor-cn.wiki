@@ -5,3 +5,4 @@
 - [校对模式](how2proof)
 - [狮从大妈](zoomquiet-leo)
 - [名留青狮](translate-log)
+- [术语对照表](translate-check)

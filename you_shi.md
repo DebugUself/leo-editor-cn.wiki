@@ -9,7 +9,7 @@
 
 ## 定文
 - 在 [Leo 文档](http://leoeditor.com/leo_toc.html), 找寻你想翻译的文章
-- 在 [issue](https://github.com/DebugUself/leo-editor-cn/issues) 和 [中文文档](http://du.zoomquiet.io/leo-editor-cn/) 中, 搜索是否已有人翻译
+- 在 [](https://github.com/DebugUself/leo-editor-cn/wiki/translate-log) 中, 搜索是否已有人翻译
 - 如果没有, 新建一个 issue (title 为文档标题. 如 ``A Brief Summary of Leo``)
 
 ## 翻译

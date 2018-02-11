@@ -9,13 +9,13 @@
 h1|h2|words|Leonine
 ---|---|---|---
 |Leo's home page||253|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/5)
-|Preliminaries|A Brief Summary of Leo|289|
-||What People are Saying about Leo|2885|
+|Preliminaries|A Brief Summary of Leo|289|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/16)
+||What People are Saying about Leo|2885|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/17)
 ||Acknowledgements|816|
 ||Leo’s MIT license|222|
 |Downloading, Installing & Running Leo|Downloading Leo|181|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/7)
-||Installing Leo|1714|
-||Running Leo|863|
+||Installing Leo|1714|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/14)
+||Running Leo|863|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/15)
 |Cheat Sheet||2034|
 |Videos about Leo||141|
 |Tutorials||70|

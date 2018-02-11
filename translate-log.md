@@ -6,16 +6,16 @@
 
 目录结构参照 [官方文档](http://leoeditor.com/leo_toc.html) 
 
-h1|h2|words|Leonine
----|---|---|---
-|Leo's home page||253|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/5)
-|Preliminaries|A Brief Summary of Leo|289|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/16)
-||What People are Saying about Leo|2885|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/17)
+h1|h2|words|Leonine|Status
+---|---|---|---|---
+|Leo's home page||253|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/5)|校对中
+|Preliminaries|A Brief Summary of Leo|289|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/16)|翻译中
+||What People are Saying about Leo|2885|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/17)|翻译中
 ||Acknowledgements|816|
 ||Leo’s MIT license|222|
-|Downloading, Installing & Running Leo|Downloading Leo|181|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/7)
-||Installing Leo|1714|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/14)
-||Running Leo|863|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/15)
+|Downloading, Installing & Running Leo|Downloading Leo|181|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/7)|翻译中
+||Installing Leo|1714|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/14)|翻译中
+||Running Leo|863|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/15)|翻译中
 |Cheat Sheet||2034|
 |Videos about Leo||141|
 |Tutorials||70|

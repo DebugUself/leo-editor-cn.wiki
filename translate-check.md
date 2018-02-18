@@ -23,11 +23,11 @@
 ||node|节点
 |O||
 ||outline|提纲
-|P|pane|正文
+|P|pane|面板
 ||package|软件包
 |Q||
 |R||
-|S||
+|S|single-click|
 ||sentinel comments|结构注释
 |T|type|键入
 |U||

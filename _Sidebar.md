@@ -4,5 +4,5 @@
 	- [宗狮模式](zong_shi)
 - [校对模式](how2proof)
 - [狮从大妈](zoomquiet-leo)
-- [名留青狮](translate-log)
-- [术语对照表](translate-check)
+- [翻译进展](translate-log)
+- [译文词典](translate-check)

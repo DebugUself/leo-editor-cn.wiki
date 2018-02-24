@@ -9,8 +9,13 @@
 
 ## 定文
 - 在 [Leo 文档](http://leoeditor.com/leo_toc.html), 找寻你想翻译的文章
-- 在 [](https://github.com/DebugUself/leo-editor-cn/wiki/translate-log) 中, 搜索是否已有人翻译
-- 如果没有, 新建一个 issue (title 为文档标题. 如 ``A Brief Summary of Leo``)
+- 在 [wiki](https://github.com/DebugUself/leo-editor-cn/wiki/translate-log) 中, 搜索是否已有人翻译
+- 如果没有, 可以告知天下, 你已认领文章啦
+	- [新建一个 issue](https://github.com/DebugUself/leo-editor-cn/issues/new)
+		- title 为文档原文标题. 如 ``A Brief Summary of Leo``, 与 [Leo 文档目录页](http://leoeditor.com/leo_toc.html) 标题一致
+	- 在 [wiki] 中, 更新翻译认领人信息, 表格填写说明
+		- Leonine 处: 填写你的 github 账号, 链接你的 issue 地址
+		- 
 
 ## 翻译
 - Fork 此仓库, 从 master 分支上 git checkout -b translate 一个新的 translate 分支来翻译文章.

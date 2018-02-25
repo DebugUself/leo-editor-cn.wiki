@@ -3,6 +3,6 @@
 	- [幼狮模式](you_shi)
 	- [宗狮模式](zong_shi)
 - [校对模式](how2proof)
-- [狮从大妈](zoomquiet-leo)
+- [大妈教程](zoomquiet-leo)
 - [翻译进展](translate-log)
 - [译文词典](translate-check)

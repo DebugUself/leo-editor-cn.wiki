@@ -2,6 +2,7 @@
 	- [大妈教程](zoomquiet-leo)
 - [翻译进展](translate-log)
 - [译文词典](translate-check)
+- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 - [幼狮模式](you_shi)
 - [宗狮模式](zong_shi)
 - [校对模式](how2proof)

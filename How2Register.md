@@ -1,7 +1,7 @@
 # 认领翻译
 
 ## 流程综述
-先 找寻文章, 再 认领文章, 就是这么简单
+先 [找寻文章](https://github.com/DebugUself/leo-editor-cn/wiki/How2Register#%E6%89%BE%E5%AF%BB%E6%96%87%E7%AB%A0), 再 [认领文章](https://github.com/DebugUself/leo-editor-cn/wiki/How2Register#%E8%AE%A4%E9%A2%86%E6%96%87%E7%AB%A0), 就是这么简单
 ## 流程详述
 ### 找寻文章
 在 [翻译进展](https://github.com/DebugUself/leo-editor-cn/wiki/TranslationLog) 中, 找寻未被翻译的章节
@@ -23,3 +23,5 @@
 	![](http://omjtq6wcu.bkt.clouddn.com/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-02-08%2000.07.54.png) 
 
 以上, 就完成认领啦, 摩拳擦掌, 开始翻译吧!
+### ChangeLog
+180301 OMlalala init

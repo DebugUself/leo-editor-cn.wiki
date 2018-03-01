@@ -1,6 +1,6 @@
 - [Leo 简介](HBLeo)
 	- [大妈教程](zoomquiet-leo)
-- [翻译进展](translate-log)
+- [翻译进展](TranslationLog)
 - [译文词典](translate-check)
 - [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
 - [幼狮模式](you_shi)

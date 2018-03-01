@@ -3,6 +3,6 @@
 - [翻译进展](TranslationLog)
 - [译文词典](translate-check)
 - [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
+- [认领翻译](How2Register)
 - [幼狮模式](you_shi)
-- [宗狮模式](zong_shi)
 - [校对模式](how2proof)

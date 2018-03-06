@@ -17,7 +17,8 @@
 2. 在 [翻译进展](https://github.com/DebugUself/leo-editor-cn/wiki/TranslationLog) 对应章节的 "翻译人员" 处, 附上链接
 	- 链接名称: 怼友 Github ID
 	- 链接地址: issue 地址
-3. 在仓库根目录的怼友 .leo 文件中, 更新对应 node 标题
+3. Fork 仓库后, 在新创建的翻译分支的根目录中, 新建 .leo 文件, 更新两个 Leo 文件的对应 node 标题
+	- 涉及 Leo 文件: 翻译协同文档 ``OBP.leo`` 和 贡献者自己的翻译文档 ``LeoDocs_NB.leo``
 	- 如, ``zoomquiet`` 想翻译 ``Cheat Sheet``, 目前刚开始翻译, 可以按如下格式标注: ``(ZQ:0%)Cheat Sheet``
 
 	![](http://omjtq6wcu.bkt.clouddn.com/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-02-08%2000.07.54.png) 

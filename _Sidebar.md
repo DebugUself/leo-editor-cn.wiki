@@ -1,8 +1,11 @@
-- [Leo 简介](HBLeo)
+- [入门]
+	- [Leo 简介](HBLeo)
 	- [大妈教程](zoomquiet-leo)
-- [翻译进展](TranslationLog)
-- [译文词典](translate-check)
-- [认领翻译](How2Register)
-- [排版指北](ChineseCopywritingGuidelines)
-- [幼狮模式](you_shi)
-- [校对模式](how2proof)
+- [流程]
+	- [认领翻译](How2Register)
+	- [翻译指北](How2Translate)
+	- [校对指北](how2proof)
+- [协同]
+	- [翻译进展](TranslationLog)
+	- [译文词典](translate-check)
+	- [排版指北](ChineseCopywritingGuidelines)

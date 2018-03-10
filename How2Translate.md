@@ -91,5 +91,5 @@
 - 代码合并成功后，你会看到一段提示 `Pull request successfully merged and closed. You’re all set—the OMlalala:tutorial-rst3 branch can be safely deleted.` 这时，你可以放心的删除修订分支`tutorial-rst3`啦。
 
 ## ChangeLog
-180310 OMlalala 增补 流程概述
-180307 OMlalala init
+- 180310 OMlalala 增补 流程概述
+- 180307 OMlalala init

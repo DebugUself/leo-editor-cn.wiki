@@ -9,19 +9,19 @@
 一级标题|二级标题|字数|翻译人员|校对人员
 ---|---|---|---|---
 |Leo's home page||253|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/5)|
-|Preliminaries|A Brief Summary of Leo|289|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/16)|
-||What People are Saying about Leo|2885|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/17)|
+|Preliminaries|A Brief Summary of Leo|289|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/16)|
+||What People are Saying about Leo|2885|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/17)|
 ||Acknowledgements|816|
 ||Leo’s MIT license|222|
-|Downloading, Installing & Running Leo|Downloading Leo|181|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/7)|
-||Installing Leo|1714|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/14)|
-||Running Leo|863|[@livingworld](https://github.com/DebugUself/leo-editor-cn/issues/15)|
+|Downloading, Installing & Running Leo|Downloading Leo|181|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/7)|
+||Installing Leo|1714|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/14)|
+||Running Leo|863|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/15)|
 |Cheat Sheet||2034|
 |Videos about Leo||141|
 |Tutorials||70|
 ||Leo in 10 Minutes|2316|
 ||Using Leo as a Personal Information Manager|876|
-||Creating Documents from Outlines|1567|
+||Creating Documents from Outlines|1567|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/2)|[@hetao](https://github.com/DebugUself/leo-editor-cn/pull/22)
 ||Writing Leo scripts in Python|986|
 ||Useful Tips|1148|
 |Users Guide||110|

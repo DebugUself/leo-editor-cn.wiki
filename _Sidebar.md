@@ -3,9 +3,10 @@
 	- [大妈教程](zoomquiet-leo)
 - 流程
 	- [认领翻译](How2Register)
+		- [翻译进展](TranslationLog)
 	- [翻译指北](How2Translate)
+		- [译文词典](translate-check)
+		- [排版指北](ChineseCopywritingGuidelines)	
 	- [校对指北](how2proof)
-- 协同
-	- [翻译进展](TranslationLog)
-	- [译文词典](translate-check)
-	- [排版指北](ChineseCopywritingGuidelines)
+
+

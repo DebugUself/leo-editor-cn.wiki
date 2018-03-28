@@ -1,8 +1,8 @@
-- 入门
+- Leo 入门
 	- [Leo 简介](HBLeo)
 	- [大妈教程](zoomquiet-leo)
-- 流程
-	- [认领翻译](How2Register)
+- 贡献流程
+	- [认领指北](How2Register)
 		- [翻译进展](TranslationLog)
 	- [翻译指北](How2Translate)
 		- [译文词典](translate-check)

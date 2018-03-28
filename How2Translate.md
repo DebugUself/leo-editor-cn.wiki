@@ -22,13 +22,13 @@
 - 获取你 Fork 后的仓库地址 
     - 打开你自己 Fork 后的仓库界面，点击 `Clone or download`, 复制仓库地址
 - 将仓库 Clone 到本地
-    - `git clone https://github.com/OMlalala/leo-editor-cn.git`
+    - 克隆仓库至本地, 如 `git clone https://github.com/OMlalala/leo-editor-cn.git`
         - `https://github.com/OMlalala/leo-editor-cn.git` 替换成 你 Fork 后的仓库地址 
-    - `cd leo-editor-cn`
+    - 切换至仓库目录下 `cd leo-editor-cn`
 
 #### 与原始仓库保持同步
 
-- 去原始仓库的主页，点击 `Clone or download`, 复制仓库地址
+- 前往 [官方仓库](https://github.com/DebugUself/leo-editor-cn) 主页，点击 `Clone or download`, 复制仓库地址
 - 添加远程仓库 `git remote add upstream https://github.com/DebugUself/leo-editor-cn.git`
 - 获取远程仓库信息 `git fetch upstream`
 - 将本地仓库的主分支(master)代码与远程仓库保持更新 `git branch --set-upstream-to=upstream/master master` 
@@ -39,15 +39,15 @@
 - 新建翻译分支, 在翻译分支中, 翻译文章
 	- ``git checkout -b translate-doc-name``
 - 分支名称, 取对应章节的关键字. 
-	- 举例, 若想翻译文章 [Creating Documents from Outlines — Leo 5.7 documentation](http://leoeditor.com/tutorial-rst3.html), 则分支名称为: ``tutorial-rst3``
-	- 观察网址: ``http://leoeditor.com/tutorial-rst3.html``
-	- 观察 .leo 翻译文件, 对应节点名称的关键字. ``@rst docs\tutorial-rst3.html``
+	- 举例, 若想翻译文章 [Creating Documents from Outlines — Leo 5.7 documentation](http://leoeditor.com/tutorial-rst3.html), 可观察文章网址: `http://leoeditor.com/tutorial-rst3.html`, 其中包含网址名称关键字 `tutorial-rst3`
+    - 或观察 `.leo` 翻译文件, 找到要翻译的节点 `@rst docs\tutorial-rst3.html`，其中包含节点名称关键字 `tutorial-rst3`
+    - 故分支名称为: `tutorial-rst3`
 
 ### 翻译
 - 建立自己的翻译文档, 如: ``mv LeoDocs.leo LeoDocs_OM.leo``
 - 打开自己的翻译文档, 即对应的 ``.leo``文件, 选择对应文章节点翻译
 - 打开协同文档 ``OBP.leo``, 翻译过程中可能随时参考更新: 译文词典及章节词典
-	- 也请见 wiki: [译文词典](https://github.com/DebugUself/leo-editor-cn/wiki/translate-check)
+	- 详见 wiki: [译文词典](https://github.com/DebugUself/leo-editor-cn/wiki/translate-check)
 - 翻译规范
     - 替换原英文翻译, 不保留原英文
     - 排版参考: [排版指北](https://github.com/DebugUself/leo-editor-cn/wiki/ChineseCopywritingGuidelines)
@@ -67,7 +67,7 @@
         - ``LeoDocs_OM.leo``, 自己的翻译文档
         - ``OBP.leo``, 协同文档, 记录了自己的翻译进展
         - ``html/file_name.html``, 对应的 html 文件
-        - ``docs/file_name.html.md``, 对应的中间文件
+        - ``docs/file_name.html.rst``, 对应的中间文件
     - 可以随时用 `git status` 检查仓库的状态
     - `git commit -m '...'` 
         - 写上你具体修订的内容，引号里面 `...` 部分就是你的 commit message, 比如 ``finish #2``

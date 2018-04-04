@@ -11,8 +11,8 @@
 |Leo's home page||253|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/5)|
 |Preliminaries|A Brief Summary of Leo|289|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/16)|
 ||What People are Saying about Leo|2885|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/17)|
-||Acknowledgements|816|@hetao|
-||Leo’s MIT license|222|@hetao|
+||Acknowledgements|816|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/28)|
+||Leo’s MIT license|222|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/29)|
 |Downloading, Installing & Running Leo|Downloading Leo|181|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/7)|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/pull/25)
 ||Installing Leo|1714|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/14)|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/pull/25)
 ||Running Leo|863|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/15)|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/pull/25)

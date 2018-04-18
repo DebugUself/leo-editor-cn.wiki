@@ -25,7 +25,7 @@
 ||Writing Leo scripts in Python|986|
 ||Useful Tips|1148|
 |Users Guide||110|
-||Customizing Leo|2503|
+||Customizing Leo|2503|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/33)|
 ||rst3 Command Reference|2462|
 ||Plugins|2230|
 ||Leo’s Commands Reference|2288|

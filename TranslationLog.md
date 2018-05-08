@@ -20,13 +20,13 @@
 |Videos about Leo||141|
 |Tutorials||70|
 ||Leo in 10 Minutes|2316|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/26)|[@hetao](https://github.com/DebugUself/leo-editor-cn/pull/27)|
-||Using Leo as a Personal Information Manager|876|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/31)|
+||Using Leo as a Personal Information Manager|876|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/31)|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/pull/32)|
 ||Creating Documents from Outlines|1567|[@OMlalala](https://github.com/DebugUself/leo-editor-cn/issues/2)|[@hetao](https://github.com/DebugUself/leo-editor-cn/pull/22)
 ||Writing Leo scripts in Python|986|
 ||Useful Tips|1148|
 |Users Guide||110|
 ||Customizing Leo|2503|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/33)|
-||rst3 Command Reference|2462|
+||rst3 Command Reference|2462|[@hetao](https://github.com/DebugUself/leo-editor-cn/issues/34)|
 ||Plugins|2230|
 ||Leo’s Commands Reference|2288|
 ||Directives Reference|2286|
